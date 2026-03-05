@@ -1,0 +1,19 @@
+[contract]
+name = "inventory-visibility-model"
+feature_schema_version = "v3"
+
+features = [
+  "sku_id",
+  "store_id",
+  "rfid_read_count_5m",
+  "rfid_last_seen_seconds",
+  "device_health_score",
+]
+
+[observability]
+required_metrics = [
+  "prediction_latency_ms",
+  "prediction_error_rate",
+  "data_drift_score",
+]
+

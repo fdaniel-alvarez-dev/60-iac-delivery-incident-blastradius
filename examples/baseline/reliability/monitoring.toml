@@ -1,0 +1,11 @@
+[metrics]
+required = [
+  "request_rate",
+  "error_rate",
+  "latency_p95_ms",
+  "data_drift_score",
+]
+
+[alerting]
+actions = ["oncall_page", "ticket_create"]
+

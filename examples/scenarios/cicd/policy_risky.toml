@@ -1,0 +1,7 @@
+[gates]
+required = ["unit_tests"]
+
+[deployment]
+strategy = "big-bang"
+rollback = "manual"
+

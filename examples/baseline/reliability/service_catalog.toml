@@ -1,0 +1,25 @@
+[[services]]
+name = "feature-store"
+owner = "ml-platform"
+depends_on = []
+
+[[services]]
+name = "training-pipeline"
+owner = "ml-platform"
+depends_on = ["feature-store"]
+
+[[services]]
+name = "model-registry"
+owner = "ml-platform"
+depends_on = []
+
+[[services]]
+name = "serving-api"
+owner = "ml-platform"
+depends_on = ["model-registry", "feature-store"]
+
+[[services]]
+name = "retail-app"
+owner = "product"
+depends_on = ["serving-api"]
+

@@ -1,0 +1,25 @@
+[[slo]]
+service = "feature-store"
+availability_target = 0.999
+latency_p95_ms_target = 120
+
+[[slo]]
+service = "training-pipeline"
+availability_target = 0.995
+latency_p95_ms_target = 500
+
+[[slo]]
+service = "model-registry"
+availability_target = 0.999
+latency_p95_ms_target = 200
+
+[[slo]]
+service = "serving-api"
+availability_target = 0.999
+latency_p95_ms_target = 80
+
+[[slo]]
+service = "retail-app"
+availability_target = 0.999
+latency_p95_ms_target = 150
+

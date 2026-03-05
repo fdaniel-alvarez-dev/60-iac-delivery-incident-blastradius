@@ -1,0 +1,15 @@
+[meta]
+environment = "prod"
+owner = "platform"
+version = "2026.03.05"
+
+[[resources]]
+type = "kubernetes_namespace"
+name = "ml-serving"
+tags = { owner = "ml-platform", cost_center = "cc-ml-001", data_classification = "internal" }
+
+[[resources]]
+type = "storage_bucket"
+name = "ml-feature-store"
+tags = { owner = "ml-platform", cost_center = "cc-ml-001", data_classification = "public" }
+

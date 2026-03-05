@@ -1,0 +1,18 @@
+[gates]
+required = [
+  "unit_tests",
+  "pipeline_smoke_tests",
+  "model_validation",
+  "artifact_traceability",
+  "canary_release",
+  "rollback_plan",
+]
+
+[model_validation]
+min_auc = 0.92
+max_data_drift_score = 0.15
+
+[deployment]
+strategy = "canary"
+rollback = "automatic"
+
